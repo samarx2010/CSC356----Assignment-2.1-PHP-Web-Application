@@ -1,0 +1,49 @@
+body{
+       background-image: url('Stars Background.jpg'); /* relative path to the local image on my computer */
+        background-size: cover; /* covers the entire page */
+        background-repeat: no-repeat;
+        background-attachment: fixed; /* fixed the position of the background */ 
+        color: #fff;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; /* better fonts to use for contrast against the background */
+
+}
+
+header{
+margin: 20px;
+
+
+}
+
+main{
+margin: 30px;
+
+}
+
+nav a{                               /* navigation bar at the top of the page */
+background-color: whitesmoke;
+color: rgb(21, 21, 123);
+padding: 10px;
+text-decoration: none;
+margin: 10px;
+border-radius: 0px;
+
+}
+
+.error{
+color: rgb(255, 0, 0);  /* error message color of DivMessage error message on application */
+
+}
+
+.img-wrap__line {
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 70%;                           /* relative position of the white bar accent */
+  height: 20px;                        /* thickness */
+  background: #fff;
+  transform: translateY(-50%);
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(255,255,255,0.12);
+}
+
+
